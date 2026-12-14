@@ -5,8 +5,8 @@
 class PowerGridModel < Formula
   desc "Python/C++ library for distribution power system analysis"
   homepage "https://lfenergy.org/projects/power-grid-model/"
-  url "https://github.com/PowerGridModel/power-grid-model/archive/refs/tags/v1.13.255.tar.gz"
-  sha256 "ca029b72c170959787ec5c809453837c6727dfd89f69251cf58fb6e50880a6e2"
+  url "https://github.com/PowerGridModel/power-grid-model/archive/refs/tags/v1.13.259.tar.gz"
+  sha256 "d34174e1dd5aaaa0745b6a76567b0c73dd6b3b3ce4aef5cf8666491abc5b7d38"
   license "MPL-2.0"
   head "https://github.com/PowerGridModel/power-grid-model.git", branch: "main"
 
